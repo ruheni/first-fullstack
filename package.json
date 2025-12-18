@@ -14,7 +14,7 @@
     "autoprefixer": "10.4.14",
     "bcrypt": "^5.1.0",
     "jsonwebtoken": "^9.0.1",
-    "next": "13.4.6",
+    "next": "16.0.10",
     "next-auth": "^4.22.1",
     "postcss": "8.4.24",
     "pusher": "^5.1.3",
